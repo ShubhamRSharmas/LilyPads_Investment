@@ -1,0 +1,448 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* Top row: 2 columns */
+.top-row {
+    display: flex;
+    min-height: 800px; /* minimum height, can increase if needed */
+}
+
+.topLeft {
+    background-color: #ffff;
+    border: 1px solid orange;
+    width: 60%;
+    box-sizing: border-box;
+    padding: 20px;
+    z-index: 1;
+}
+
+.topLeft img {
+    position: absolute; /* child */
+    top: 27px;
+    left: 75px;
+    width: 90px;
+    height: 54px;
+    opacity: 1;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding-left: 220px;
+    padding-top: 25px;
+}
+
+.navbar .logo {
+    margin-right: 50px;
+}
+
+.navbar h3 {
+    font-family: 'Lexend', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    text-align: center;
+    margin: 0;
+    opacity: 1;
+    color: #000;
+    width: 58;
+    height: 18;
+    top: 41px;
+    left: 290px;
+    opacity: 1;
+
+}
+
+.navbar .home {
+    color: #7C5AC7;
+    font-weight: 700;
+}
+hr{
+    color: #9E2349;
+    width: 2%;
+    position: relative;
+    top:83px;
+    left: -402px;
+    width: 23;
+    opacity: 1;
+    border-width: 4px;
+
+}
+.t1{
+    padding-top: 50px;
+    padding-bottom: -500px;
+    padding-left: 100px;
+    padding-right: 0px;
+}
+.t2{
+    top: -50px;
+    padding-left: 60px;
+    padding-right: 0px;
+    font-family: DM Serif Display;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 71px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    position: relative;
+
+}
+.t3{
+    position: relative;
+    top:-100px;
+    padding-bottom: 0px;
+    padding-left: 60px;
+    padding-right: 0px;
+    width: 548;
+    height: 52;
+    opacity: 0.5;
+    font-family: Lexend;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+}
+
+.invest-btn {
+    width: 271px;
+    height: 60px;
+    opacity: 1;
+    position: absolute;
+    top: 568px;
+    left: 75px;
+    border-radius: 20px;
+    padding: 20px 50px;
+    gap: 4px;
+    background-color: #7D59C3;
+    color: white;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Lexend;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.invest-btn i {
+    margin-left: 8px;   /* small gap from text */
+    font-size: 16px;
+}
+
+.numbers {
+    display: flex;
+    justify-content: flex-start; 
+    align-items: left;
+    width: 100%;
+    gap:150px;
+    margin: 0 auto;
+    transform: translateX(60px);
+}
+
+.numbers div {
+    text-align: left;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.4;
+    font-size: 16px;
+}
+
+.numbers div span.number {
+    color: #7D59C3; /* purple */
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.topRight {
+    background-image: url("./public/images/RHSBackGround.png");  
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    background-color: violet; 
+    border: 1px solid red;
+    width: 40%;
+    min-height: 600px;
+    box-sizing: border-box;
+    position: relative;
+    overflow: visible;
+}
+
+
+.topRight-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.topRight-buttons {
+    position: absolute;
+    top: 20px;                  
+    right: 20px;                
+    display: flex;
+    gap: 20px;                  
+}
+
+
+.contact-btn {
+    width: 157px;
+    height: 58px;
+    top: 21px;
+    left: 1065px;
+    opacity: 1;
+    border-radius: 20px;
+    gap: 10px;
+    padding: 20px 40px;
+    background-color: #7c58c2;
+    border: 1px solid white;   
+    color: white;               
+}
+
+/* Log In button */
+.login-btn {
+    width: 127;
+    height: 58;
+    top: 21px;
+    left: 1238px;
+    opacity: 1;
+    border-radius: 20px;
+    gap: 10px;
+    padding-top: 20px;
+    padding-right: 40px;
+    padding-bottom: 20px;
+    padding-left: 40px;
+    border: none;
+
+}
+
+.phone1{
+    position: absolute;
+    height: 560px;
+    padding-top: 100px;
+    padding-left: 0px;
+    object-fit: contain;
+    z-index: 10;
+    left: -80px;
+}
+.Geminin{
+    height: 230px;
+    padding-top: 255px;
+    padding-right: 0px;
+    left:-120px;
+    z-index: 11;
+    position: absolute;
+    width:50%;
+    
+}
+
+.phone2{
+    position: absolute;
+    height: 560px;
+    padding-top: 100px;
+    padding-left: 0px;
+    object-fit: contain;
+    z-index: 10;
+    left: 300px;
+}
+
+
+/* Second row: 20% less than top row */
+.why-us-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, auto);
+  width: 100%;
+  border-top: 1px solid #D9D9D9;
+  border-left: 1px solid #D9D9D9;
+}
+
+.why-us-grid > div {
+  padding: 32px;
+  border-right: 1px solid #D9D9D9;
+  border-bottom: 1px solid #D9D9D9;
+}
+
+.left-text h2 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 130%;
+}
+
+.left-text h4 {
+  color: #9E2349;
+  margin-bottom: 12px;
+}
+
+.box h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.box p {
+  font-size: 14px;
+  color: #666;
+  line-height: 160%;
+}
+
+/* Third row: 20% less than second row */
+/* FOOTER MAIN CONTAINER */
+.footer {
+  display: flex;
+  padding: 50px 80px;
+  background: #1c1c1c;
+  color: white;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* LEFT SIDE */
+.footer-left {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Newsletter */
+.newsletter {
+  display: flex;
+  width: 100%;
+}
+
+.newsletter input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 6px 0 0 6px;
+  border: none;
+  outline: none;
+}
+
+.subscribe-btn {
+  padding: 14px 22px;
+  background: #7D59C3;
+  color: white;
+  border: none;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+}
+
+.signup-heading {
+  font-size: 26px;
+  width: 80%;
+}
+
+.signup-btn {
+  background: #7D59C3;
+  padding: 13px 28px;
+  border-radius: 10px;
+  color: white;
+  border: none;
+  width: fit-content;
+}
+
+.social-icons {
+  display: flex;
+  gap: 16px;
+}
+
+.icon {
+  width: 34px;
+}
+
+/* Divider */
+.footer-divider {
+  width: 1px;
+  background: #555;
+  margin: 0 40px;
+}
+
+/* RIGHT SIDE */
+.footer-right {
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* ROW 1 — Logo + Reach Us */
+.row1 {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;   /* logo + address gap FIXED */
+}
+
+.lotus-logo {
+  width: 110px;
+}
+
+/* Ensure Reach Us At is snug */
+.rua h4 {
+  margin-bottom: 8px;
+  margin-left: 0px;
+}
+
+/* ROWS 2 AND 3 GRID */
+.footer-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Each row (Network + Product + Our Story) */
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* Boxes */
+.footer-box {
+  min-width: 150px;
+}
+
+.footer-box h4 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.footer-box p {
+  margin: 4px 0px;
+  font-size: 15px;
+  opacity: 0.85;
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px) {
+  .footer {
+    flex-direction: column;
+  }
+
+  .footer-right, .footer-left {
+    width: 100%;
+  }
+
+  .footer-divider {
+    display: none;
+  }
+
+  .row1 {
+    flex-direction: row;
+    gap: 15px;
+  }
+
+  .footer-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
